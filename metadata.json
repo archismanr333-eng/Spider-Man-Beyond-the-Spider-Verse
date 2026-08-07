@@ -1,0 +1,6 @@
+{
+  "name": "Spider-Man: Beyond the Spider-Verse | Official Cinematic Experience",
+  "description": "An immersive, AAA-quality promotional campaign experience for Spider-Man: Beyond the Spider-Verse, featuring interactive story dimensions, character dossier carousels, a multiverse transit examiner, and an AI-powered Spider-Variant Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
